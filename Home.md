@@ -485,14 +485,7 @@ DMG - 방어력 = 피해량
 
 
 # 4. 개발자
->이진혁 [PM]    
-서강욱 [Directing/DEV]    
-윤정섭 [Directing/DEV]    
-이강원 [DEV]    
-손건희 [DEV]    
-이상연 [DEV]    
-최정이 [AD]    
-이가은 [UI]
+> 서강욱 [Directing/DEV]
 
 <details>
 <summary> 도움 </summary>
@@ -500,6 +493,9 @@ DMG - 방어력 = 피해량
     
 오지원 [Item]    
 한성재 [Sound]    
+최정이 [AD]    
+이가은 [UI]
+이진혁 [PM] 
 
 </div>
 </details>      
