@@ -270,9 +270,7 @@ HP회복 업무를 담당. (잃은 체력 * 현재 월드)코인을 지불하고
 * 손건희
 
     
-# 3. 시스템    
-게임 시스템 참고    
-https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80-%EA%B2%8C%EC%9E%84-%ED%94%8C%EB%A0%88%EC%9D%B4    
+# 3. 시스템     
 ## 3.1. 월드와 스테이지
 ### 3.1.1. 월드
 * #### 3.1.1.0. 매표소 입구 (로비)
@@ -355,8 +353,7 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
  * 스케이트 [서브스탯 공]
  * 운동화
 ### 3.2.5. 아티팩트
-아티팩트는 총 3개까지 선택하여 착용할 수 있다. 같은 아이템의 중복 착용은 불가능하다.    
-데이터 시트를 참고할 것 (https://docs.google.com/spreadsheets/d/1x5u1H4b8lBRSa815WrVkgHtUzTr-3MFJkthIlZOvJas/)    
+아티팩트는 총 3개까지 선택하여 착용할 수 있다. 같은 아이템의 중복 착용은 불가능하다.       
 <details>
 <summary>접기/펼치기</summary>
 <div markdown="1">
